@@ -1,0 +1,20 @@
+{
+  "name": "dataiku_api_client",
+  "package": "dataiku-api-client",
+  "version": "1.0.0",
+  "title": "مكتبة dataiku_api_client — مكتبة dataikuapi للغة APL للغة APL",
+  "description": "مكتبة dataikuapi للغة APL. كلمات عربية للغة APL تلف حزمة dataikuapi.",
+  "entry": "dataiku_api_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dataiku-api-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dataiku_api_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dataiku_api_client"
+}
